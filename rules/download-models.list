@@ -1,0 +1,14 @@
+# Model weights & Google software/update downloads (classical)
+DOMAIN,search.lmstudio.ai
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,civitai.com
+DOMAIN-SUFFIX,civitai.green
+DOMAIN-SUFFIX,civitai.red
+DOMAIN-SUFFIX,civitai.blue
+DOMAIN,civitai-delivery-worker-prod.5ac0637cfd0766c97916cefa3764fbdf.r2.cloudflarestorage.com
+DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,ollama.ai
+DOMAIN,dd20bb891979d25aebc8bec07b2b3bbc.r2.cloudflarestorage.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
